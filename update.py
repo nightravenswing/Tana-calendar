@@ -12,6 +12,7 @@ Already listed, do not repeat:
 {known}
 
 Reply with only a JSON array inside <events></events> tags. Each item: date (YYYY-MM-DD), title, type, venue, time, note, url.
+Leave out events meant only for African American attendees. Events open to everyone stay, whoever hosts them.
 Include only events whose date you saw on a page you found. Put anything unconfirmed in note."""
 
 text = subprocess.run(
