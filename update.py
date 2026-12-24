@@ -1,14 +1,17 @@
 import datetime, json, re, subprocess
 
-# Organizers whose events are never listed. Compared without case or punctuation.
-EXCLUDED = ["African American Quilters of Baltimore"]
+# Groups whose regular meetings are not listed. Their public events are.
+SKIP_MEETINGS = ["African American Quilters of Baltimore"]
 
 def plain(text):
     return re.sub(r"\W", "", str(text).lower())
 
-def excluded(e):
-    text = plain(f'{e.get("title")} {e.get("venue")} {e.get("note")}')
-    return any(plain(name) in text for name in EXCLUDED)
+def skipped(e):
+    """True for a listed group's meeting: a title that is only its name, or that says it is a meeting."""
+    title = plain(e["title"])
+    about = title + plain(e.get("venue")) + plain(e.get("note"))
+    return any(plain(g) in about and (title in (plain(g), "the" + plain(g)) or "meeting" in title)
+               for g in SKIP_MEETINGS)
 
 today = datetime.date.today().isoformat()
 events = json.load(open("events.json"))
@@ -22,7 +25,8 @@ Already listed, do not repeat:
 {known}
 
 Reply with only a JSON array inside <events></events> tags. Each item: date (YYYY-MM-DD), title, type, venue, time, note, url.
-Leave out events meant only for African American attendees, and anything by: {"; ".join(EXCLUDED)}. Events open to everyone stay.
+Leave out events meant only for African American attendees. Events open to everyone stay.
+Leave out regular meetings of these groups: {"; ".join(SKIP_MEETINGS)}. Do include their public events, such as launches, showcases and exhibitions, with a title that says what the event is.
 Include only events whose date you saw on a page you found. Put anything unconfirmed in note."""
 
 text = subprocess.run(
@@ -40,7 +44,7 @@ added = 0
 for e in json.loads(match.group(1)):
     if (re.fullmatch(r"\d{4}-\d\d-\d\d", str(e.get("date"))) and e["date"] >= today
             and e.get("title") and e.get("type") in ("music", "film", "fiber")
-            and str(e.get("url", "")).startswith("https://") and key(e) not in seen and not excluded(e)):
+            and str(e.get("url", "")).startswith("https://") and key(e) not in seen and not skipped(e)):
         events.append(e); seen.add(key(e)); added += 1
 
 events.sort(key=lambda e: e["date"])
