@@ -4,9 +4,9 @@
 <title>Baltimore Bass &amp; Fiber</title>
 <meta name="claude:search" content="A calendar of Baltimore-area electronic music, horror, sci-fi and arthouse film, and fiber arts events. Browse by month, filter by music, film or fiber, tap a day, and open each event's source.">
 <style>
-:root{--bg:#f6f3ee;--fg:#1d1a22;--mut:#6b6472;--card:#fff;--m:#6d35c9;--f:#b4551d;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141218;--fg:#eee9f2;--mut:#a79fb0;--card:#201d27;--m:#b794f6;--f:#f0a064;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#141218;--fg:#eee9f2;--mut:#a79fb0;--card:#201d27;--m:#b794f6;--f:#f0a064;color-scheme:dark}
+:root{--bg:#f6f3ee;--fg:#1d1a22;--mut:#6b6472;--card:#fff;--m:#6d35c9;--f:#b4551d;--now:#1f6feb;--nowbg:#dbe9ff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141218;--fg:#eee9f2;--mut:#a79fb0;--card:#201d27;--m:#b794f6;--f:#f0a064;--now:#5b9dff;--nowbg:#17345f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#141218;--fg:#eee9f2;--mut:#a79fb0;--card:#201d27;--m:#b794f6;--f:#f0a064;--now:#5b9dff;--nowbg:#17345f;color-scheme:dark}
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,sans-serif}
 main{max-width:640px;margin:auto;padding:16px}
 h1{font-size:22px;margin:0 0 10px}
@@ -17,9 +17,11 @@ button[aria-pressed=true]{border-color:var(--fg)}
 #grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
 #grid span{color:var(--mut);font-size:12px}
 #grid button{padding:5px 0;min-height:42px}
+#grid .today{background:var(--nowbg);box-shadow:inset 0 0 0 2px var(--now);font-weight:700}
 i{display:inline-block;width:6px;height:6px;border-radius:3px;margin:0 1px;background:var(--m)}
 i.fiber{background:var(--f)}
 i.film{background:#23966f}
+#filters i{width:9px;height:9px;border-radius:50%;margin:0 6px 0 0}
 article.film{border-left-color:#23966f}
 article{background:var(--card);border-radius:10px;padding:10px 12px;margin:8px 0;border-left:4px solid var(--m)}
 article.fiber{border-color:var(--f)}
@@ -39,15 +41,17 @@ let events=[],type="all",day=null;
 const now=new Date();let y=now.getFullYear(),m=now.getMonth();
 const el=(t,txt,cls)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
 function render(){
- $("filters").replaceChildren(...["all","music","film","fiber"].map(t=>{const b=el("button",{all:"All",music:"Music",film:"Film",fiber:"Fiber arts"}[t]);b.setAttribute("aria-pressed",type===t);b.onclick=()=>{type=t;render()};return b}));
+ $("filters").replaceChildren(...["all","music","film","fiber"].map(t=>{const b=el("button",{all:"All",music:"Music",film:"Film",fiber:"Fiber arts"}[t]);if(t!=="all")b.prepend(el("i",null,t));b.setAttribute("aria-pressed",type===t);b.onclick=()=>{type=t;render()};return b}));
  $("title").textContent=new Date(y,m,1).toLocaleDateString("en-US",{month:"long",year:"numeric"});
  const key=y+"-"+String(m+1).padStart(2,"0");
  const shown=events.filter(e=>String(e.date).startsWith(key)&&(type==="all"||e.type===type)).sort((a,b)=>a.date.localeCompare(b.date));
+ const t=new Date(),today=[t.getFullYear(),String(t.getMonth()+1).padStart(2,"0"),String(t.getDate()).padStart(2,"0")].join("-");
  const cells=[..."SMTWTFS"].map(d=>el("span",d));
  for(let i=0;i<new Date(y,m,1).getDay();i++)cells.push(el("span"));
  for(let d=1;d<=new Date(y,m+1,0).getDate();d++){
   const k=key+"-"+String(d).padStart(2,"0"),b=el("button",d);
   b.append(el("br"),...shown.filter(e=>e.date===k).map(e=>el("i",null,e.type)));
+  if(k===today){b.className="today";b.setAttribute("aria-current","date")}
   b.setAttribute("aria-pressed",day===k);b.onclick=()=>{day=day===k?null:k;render()};cells.push(b)}
  $("grid").replaceChildren(...cells);
  const list=shown.filter(e=>!day||e.date===day);
