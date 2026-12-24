@@ -1,5 +1,15 @@
 import datetime, json, re, subprocess
 
+# Organizers whose events are never listed. Compared without case or punctuation.
+EXCLUDED = ["African American Quilters of Baltimore"]
+
+def plain(text):
+    return re.sub(r"\W", "", str(text).lower())
+
+def excluded(e):
+    text = plain(f'{e.get("title")} {e.get("venue")} {e.get("note")}')
+    return any(plain(name) in text for name in EXCLUDED)
+
 today = datetime.date.today().isoformat()
 events = json.load(open("events.json"))
 known = "\n".join(f'{e["date"]} | {e["title"]} | {e.get("venue","")}' for e in events if e["date"] >= today)
@@ -12,6 +22,7 @@ Already listed, do not repeat:
 {known}
 
 Reply with only a JSON array inside <events></events> tags. Each item: date (YYYY-MM-DD), title, type, venue, time, note, url.
+Leave out events meant only for African American attendees, and anything by: {"; ".join(EXCLUDED)}. Events open to everyone stay.
 Include only events whose date you saw on a page you found. Put anything unconfirmed in note."""
 
 text = subprocess.run(
@@ -22,14 +33,14 @@ if not match:
     raise SystemExit("No event list returned:\n" + text[-500:])
 
 def key(e):
-    return (e["date"], re.sub(r"\W", "", e["title"].lower()))
+    return (e["date"], plain(e["title"]))
 
 seen = {key(e) for e in events}
 added = 0
 for e in json.loads(match.group(1)):
     if (re.fullmatch(r"\d{4}-\d\d-\d\d", str(e.get("date"))) and e["date"] >= today
             and e.get("title") and e.get("type") in ("music", "film", "fiber")
-            and str(e.get("url", "")).startswith("https://") and key(e) not in seen):
+            and str(e.get("url", "")).startswith("https://") and key(e) not in seen and not excluded(e)):
         events.append(e); seen.add(key(e)); added += 1
 
 events.sort(key=lambda e: e["date"])
