@@ -1,7 +1,8 @@
 name: Update calendar
 on:
   schedule:
-    - cron: "0 13 * * 1"
+    - cron: "0 13 * * 1" # full search
+    - cron: "0 13 * * 0,2-6" # showtimes only
   workflow_dispatch:
   push:
     branches: [main]
@@ -20,7 +21,7 @@ jobs:
       - if: github.event_name != 'push'
         run: |
           npm install -g @anthropic-ai/claude-code
-          python update.py
+          python update.py ${{ github.event.schedule == '0 13 * * 0,2-6' && 'times' || '' }}
           git config user.name calendar-bot
           git config user.email calendar-bot@users.noreply.github.com
           git commit -am "Update events" && git push || echo "Nothing new"
