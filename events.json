@@ -9,14 +9,6 @@
   "venue": "The Charles, 1711 N Charles St"
  },
  {
-  "date": "2027-03-04",
-  "note": "First listed date",
-  "title": "Twin Peaks: Fire Walk With Me",
-  "type": "film",
-  "url": "https://thecharles.com/movies/",
-  "venue": "The Charles"
- },
- {
   "date": "2026-12-23",
   "note": "First run",
   "time": "12:15, 3:30, 6:45 PM",
@@ -32,135 +24,6 @@
   "type": "film",
   "url": "https://thecharles.com/movies/",
   "venue": "The Charles"
- },
- {
-  "date": "2027-01-07",
-  "note": "Monthly cult film night; title not listed",
-  "time": "7 PM",
-  "title": "Mondo Baltimore!",
-  "type": "film",
-  "url": "https://oazis.app/en/event/mondo-baltimore-baltimore-2027-01-07",
-  "venue": "Ottobar upstairs, 2549 N Howard St"
- },
- {
-  "date": "2027-02-04",
-  "note": "Expected: first Thursday monthly",
-  "time": "7 PM",
-  "title": "Mondo Baltimore!",
-  "type": "film",
-  "url": "https://oazis.app/en/event/mondo-baltimore-baltimore",
-  "venue": "Ottobar upstairs"
- },
- {
-  "date": "2027-03-04",
-  "note": "Expected: first Thursday monthly",
-  "time": "7 PM",
-  "title": "Mondo Baltimore!",
-  "type": "film",
-  "url": "https://oazis.app/en/event/mondo-baltimore-baltimore",
-  "venue": "Ottobar upstairs"
- },
- {
-  "date": "2027-01-25",
-  "note": "Revival, apocalyptic; time not listed",
-  "title": "The Hole (Tsai Ming-liang)",
-  "type": "film",
-  "url": "https://thecharles.com/movies/",
-  "venue": "The Charles"
- },
- {
-  "date": "2027-01-28",
-  "note": "70s sci-fi revival; first listed date",
-  "title": "Demon Seed",
-  "type": "film",
-  "url": "https://thecharles.com/movies/",
-  "venue": "The Charles"
- },
- {
-  "date": "2027-02-11",
-  "note": "Experimental horror; first listed date",
-  "title": "Begotten",
-  "type": "film",
-  "url": "https://thecharles.com/movies/",
-  "venue": "The Charles"
- },
- {
-  "date": "2027-01-02",
-  "note": "First-Saturday meeting; confirm for holiday week",
-  "time": "11 AM–2 PM",
-  "title": "African American Quilters of Baltimore",
-  "type": "fiber",
-  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
-  "venue": "St. Bartholomew’s Church, 4711 Edmondson Ave"
- },
- {
-  "date": "2027-01-06",
-  "note": "First Wednesdays",
-  "time": "6–8 PM",
-  "title": "Community Stitch Night",
-  "type": "fiber",
-  "url": "https://baltimorebeat.com/baltimore-events-12-23-26-1-6-26/",
-  "venue": "Creative Alliance, 3134 Eastern Ave"
- },
- {
-  "date": "2027-02-06",
-  "note": "Recurring first Saturday",
-  "time": "11 AM–2 PM",
-  "title": "African American Quilters of Baltimore",
-  "type": "fiber",
-  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
-  "venue": "St. Bartholomew’s Church"
- },
- {
-  "date": "2027-03-06",
-  "note": "Recurring first Saturday",
-  "time": "11 AM–2 PM",
-  "title": "African American Quilters of Baltimore",
-  "type": "fiber",
-  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
-  "venue": "St. Bartholomew’s Church"
- },
- {
-  "date": "2027-01-09",
-  "note": "Guild is based in Ellicott City; check registration",
-  "title": "Dyeing workshops with Mary Herron",
-  "type": "fiber",
-  "url": "https://wggb.org/",
-  "venue": "Weavers Guild of Greater Baltimore"
- },
- {
-  "date": "2027-01-30",
-  "note": "Maryland Sheep & Wool classes",
-  "title": "Sheep & Wool Winterfest, day 1",
-  "type": "fiber",
-  "url": "https://sheepandwool.org/winterfest-2027/",
-  "venue": "Online"
- },
- {
-  "date": "2027-01-31",
-  "note": "Maryland Sheep & Wool classes",
-  "title": "Sheep & Wool Winterfest, day 2",
-  "type": "fiber",
-  "url": "https://sheepandwool.org/winterfest-2027/",
-  "venue": "Online"
- },
- {
-  "date": "2027-04-17",
-  "note": "Baltimore Heritage Quilt Guild",
-  "time": "10 AM–5 PM",
-  "title": "Quilt EXPO 2027, day 1",
-  "type": "fiber",
-  "url": "https://www.baltimorequilters.com/expo-2027/",
-  "venue": "Maryland State Fairgrounds, Timonium"
- },
- {
-  "date": "2027-04-18",
-  "note": "Baltimore Heritage Quilt Guild",
-  "time": "10 AM–5 PM",
-  "title": "Quilt EXPO 2027, day 2",
-  "type": "fiber",
-  "url": "https://www.baltimorequilters.com/expo-2027/",
-  "venue": "Maryland State Fairgrounds, Timonium"
  },
  {
   "date": "2026-12-24",
@@ -200,11 +63,202 @@
  },
  {
   "date": "2027-01-02",
+  "note": "First-Saturday meeting; confirm for holiday week",
+  "time": "11 AM–2 PM",
+  "title": "African American Quilters of Baltimore",
+  "type": "fiber",
+  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
+  "venue": "St. Bartholomew’s Church, 4711 Edmondson Ave"
+ },
+ {
+  "date": "2027-01-02",
   "note": "Techno, ambient (not from RA listing text)",
   "time": "10 AM–4 PM",
   "title": "First Flush Into 2027",
   "type": "music",
   "url": "https://findmyrave.com/raves/baltimore/new-years-eve",
   "venue": "Area 405, 405 E Oliver St"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "Kids Beginner Workshop (sewing)",
+  "type": "fiber",
+  "venue": "Happy Hour Fabric, 3600 Clipper Mill Rd, Ste 117",
+  "time": "",
+  "note": "Date is from a search snippet of the shop's homepage; the year is inferred from the surrounding December 2026 dates. Time, price and age range are unconfirmed. This is a kids' class.",
+  "url": "https://www.happyhourfabric.com/"
+ },
+ {
+  "date": "2027-01-06",
+  "note": "First Wednesdays",
+  "time": "6–8 PM",
+  "title": "Community Stitch Night",
+  "type": "fiber",
+  "url": "https://baltimorebeat.com/baltimore-events-12-23-26-1-6-26/",
+  "venue": "Creative Alliance, 3134 Eastern Ave"
+ },
+ {
+  "date": "2027-01-07",
+  "note": "Monthly cult film night; title not listed",
+  "time": "7 PM",
+  "title": "Mondo Baltimore!",
+  "type": "film",
+  "url": "https://oazis.app/en/event/mondo-baltimore-baltimore-2027-01-07",
+  "venue": "Ottobar upstairs, 2549 N Howard St"
+ },
+ {
+  "date": "2027-01-09",
+  "note": "Guild is based in Ellicott City; check registration",
+  "title": "Dyeing workshops with Mary Herron",
+  "type": "fiber",
+  "url": "https://wggb.org/",
+  "venue": "Weavers Guild of Greater Baltimore"
+ },
+ {
+  "date": "2027-01-23",
+  "title": "Play With Color! workshop with Daryl Lancaster (Weavers Guild of Greater Baltimore)",
+  "type": "fiber",
+  "venue": "Online (Zoom)",
+  "time": "10:00-14:00 EST",
+  "note": "$90, limited to active guild members, maximum 15 students. Online, not in person.",
+  "url": "https://wggb.org/product/coming-soon-workshop-play-with-color-jan-23-2027/"
+ },
+ {
+  "date": "2027-01-25",
+  "note": "Revival, apocalyptic; time not listed",
+  "title": "The Hole (Tsai Ming-liang)",
+  "type": "film",
+  "url": "https://thecharles.com/movies/",
+  "venue": "The Charles"
+ },
+ {
+  "date": "2027-01-28",
+  "note": "70s sci-fi revival; first listed date",
+  "title": "Demon Seed",
+  "type": "film",
+  "url": "https://thecharles.com/movies/",
+  "venue": "The Charles"
+ },
+ {
+  "date": "2027-01-30",
+  "note": "Maryland Sheep & Wool classes",
+  "title": "Sheep & Wool Winterfest, day 1",
+  "type": "fiber",
+  "url": "https://sheepandwool.org/winterfest-2027/",
+  "venue": "Online"
+ },
+ {
+  "date": "2027-01-30",
+  "title": "Keep Hush x Beatitude: Babypufff, CalvoMusic, Dee Clark, DJ Dolla",
+  "type": "music",
+  "venue": "halo, 2031 Maryland Ave",
+  "time": "21:00",
+  "note": "Tagged bass, club and jungle on Shotgun; about $28. Resident Advisor was checked through search results only, because opening its pages directly was not permitted, so its listings may be incomplete here.",
+  "url": "https://shotgun.live/en/cities/baltimore/house"
+ },
+ {
+  "date": "2027-01-31",
+  "note": "Maryland Sheep & Wool classes",
+  "title": "Sheep & Wool Winterfest, day 2",
+  "type": "fiber",
+  "url": "https://sheepandwool.org/winterfest-2027/",
+  "venue": "Online"
+ },
+ {
+  "date": "2027-02-02",
+  "title": "Band Weaving Traditions Around the World, with Jennifer Williams (Weavers Guild program)",
+  "type": "fiber",
+  "venue": "Online (Zoom)",
+  "time": "19:30",
+  "note": "A guild talk, not a hands-on workshop. Guest access is unconfirmed.",
+  "url": "https://wggb.org/26-27-program-jennifer-williams/"
+ },
+ {
+  "date": "2027-02-04",
+  "note": "Expected: first Thursday monthly",
+  "time": "7 PM",
+  "title": "Mondo Baltimore!",
+  "type": "film",
+  "url": "https://oazis.app/en/event/mondo-baltimore-baltimore",
+  "venue": "Ottobar upstairs"
+ },
+ {
+  "date": "2027-02-06",
+  "note": "Recurring first Saturday",
+  "time": "11 AM–2 PM",
+  "title": "African American Quilters of Baltimore",
+  "type": "fiber",
+  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
+  "venue": "St. Bartholomew’s Church"
+ },
+ {
+  "date": "2027-02-06",
+  "title": "Kellie Allen at Dark Room, with Feroun",
+  "type": "music",
+  "venue": "Dark Room",
+  "time": "21:00",
+  "note": "House/techno; about $11. RA listing says to email Deepsidebaltimore@gmail.com for info and address. A map listing gives 402 N Howard St, which is unconfirmed for this event.",
+  "url": "https://shotgun.live/en/cities/baltimore/house"
+ },
+ {
+  "date": "2027-02-11",
+  "note": "Experimental horror; first listed date",
+  "title": "Begotten",
+  "type": "film",
+  "url": "https://thecharles.com/movies/",
+  "venue": "The Charles"
+ },
+ {
+  "date": "2027-02-19",
+  "title": "Blade Rave (vampire-themed rave)",
+  "type": "music",
+  "venue": "Nevermore Hall, 20 Market Place",
+  "time": "21:00",
+  "note": "Described as goth, techno and house in one search summary; the genre is not firmly confirmed. Tickets from about $30-35.",
+  "url": "https://nightout.com/events/v/blade-rave-a-vampire-themed-rave-nevermore-hall-baltimore-2027-02-19/tickets"
+ },
+ {
+  "date": "2027-03-04",
+  "note": "First listed date",
+  "title": "Twin Peaks: Fire Walk With Me",
+  "type": "film",
+  "url": "https://thecharles.com/movies/",
+  "venue": "The Charles"
+ },
+ {
+  "date": "2027-03-04",
+  "note": "Expected: first Thursday monthly",
+  "time": "7 PM",
+  "title": "Mondo Baltimore!",
+  "type": "film",
+  "url": "https://oazis.app/en/event/mondo-baltimore-baltimore",
+  "venue": "Ottobar upstairs"
+ },
+ {
+  "date": "2027-03-06",
+  "note": "Recurring first Saturday",
+  "time": "11 AM–2 PM",
+  "title": "African American Quilters of Baltimore",
+  "type": "fiber",
+  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
+  "venue": "St. Bartholomew’s Church"
+ },
+ {
+  "date": "2027-04-17",
+  "note": "Baltimore Heritage Quilt Guild",
+  "time": "10 AM–5 PM",
+  "title": "Quilt EXPO 2027, day 1",
+  "type": "fiber",
+  "url": "https://www.baltimorequilters.com/expo-2027/",
+  "venue": "Maryland State Fairgrounds, Timonium"
+ },
+ {
+  "date": "2027-04-18",
+  "note": "Baltimore Heritage Quilt Guild",
+  "time": "10 AM–5 PM",
+  "title": "Quilt EXPO 2027, day 2",
+  "type": "fiber",
+  "url": "https://www.baltimorequilters.com/expo-2027/",
+  "venue": "Maryland State Fairgrounds, Timonium"
  }
 ]
