@@ -6,7 +6,7 @@ known = "\n".join(f'{e["date"]} | {e["title"]} | {e.get("venue","")}' for e in e
 
 prompt = f"""Today is {today}. Search the web for upcoming Baltimore events in the next 60 days:
 - music (type "music"): jungle, drum and bass, happy hardcore, jersey club, footwork, techno, breakbeat, baile funk, afrobeats, dancehall, UK garage, hardcore (electronic, not punk). Check Resident Advisor first.
-- film (type "film"): horror, sci-fi and B-movie screenings within 5 miles of downtown, including small cinemas and microcinemas.
+- film (type "film"): horror, sci-fi and B-movie screenings, plus visually striking arthouse films of any genre, within 5 miles of downtown, including small cinemas and microcinemas. For an arthouse film, say in note what makes it visually notable.
 - fiber arts (type "fiber").
 Already listed, do not repeat:
 {known}
