@@ -5,7 +5,7 @@ events = json.load(open("events.json"))
 known = "\n".join(f'{e["date"]} | {e["title"]} | {e.get("venue","")}' for e in events if e["date"] >= today)
 
 prompt = f"""Today is {today}. Search the web for upcoming Baltimore events in the next 60 days:
-- music (type "music"): jungle, drum and bass, happy hardcore, jersey club, footwork, techno. Check Resident Advisor first.
+- music (type "music"): jungle, drum and bass, happy hardcore, jersey club, footwork, techno, breakbeat, baile funk, afrobeats, dancehall, UK garage, hardcore (electronic, not punk). Check Resident Advisor first.
 - film (type "film"): horror, sci-fi and B-movie screenings within 5 miles of downtown, including small cinemas and microcinemas.
 - fiber arts (type "fiber").
 Already listed, do not repeat:
