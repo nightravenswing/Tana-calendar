@@ -115,6 +115,15 @@
   "venue": "Weavers Guild of Greater Baltimore"
  },
  {
+  "date": "2027-01-10",
+  "title": "What's Next fiber arts group meetup",
+  "type": "fiber",
+  "venue": "A member's home, Baltimore (address not listed)",
+  "time": "3:00-5:00 PM",
+  "note": "RSVP by email to the organization. Listing may be a placeholder; confirm before going.",
+  "url": "https://whatsnextbaltimore.org/events"
+ },
+ {
   "date": "2027-01-23",
   "title": "Play With Color! workshop with Daryl Lancaster (Weavers Guild of Greater Baltimore)",
   "type": "fiber",
@@ -183,6 +192,15 @@
   "venue": "Ottobar upstairs"
  },
  {
+  "date": "2027-02-04",
+  "title": "Twin Peaks Season 2, Episodes 17-19",
+  "type": "film",
+  "venue": "The Charles, 1711 N Charles St",
+  "time": "",
+  "note": "TV episodes in the revival series, horror-mystery. Date seen in a search excerpt of the Charles revival page; the page itself could not be opened. Check showtime.",
+  "url": "https://thecharles.com/movies/revival-series/"
+ },
+ {
   "date": "2027-02-06",
   "note": "Recurring first Saturday",
   "time": "11 AM–2 PM",
@@ -209,6 +227,24 @@
   "venue": "The Charles"
  },
  {
+  "date": "2027-02-13",
+  "title": "Planet of the Drums with Craze (Dieselboy, AK1200, DJ Dara)",
+  "type": "music",
+  "venue": "Baltimore Soundstage",
+  "time": "8:30 PM",
+  "note": "Drum and bass lineup. Date seen on third-party listings, not confirmed on the venue's own page. One listing also names MC Messinian. Not opened directly.",
+  "url": "https://www.ticketmaster.com/planet-of-the-drums-tour-tickets/artist/873767"
+ },
+ {
+  "date": "2027-02-18",
+  "title": "Twin Peaks Season 2, Episodes 20-22",
+  "type": "film",
+  "venue": "The Charles, 1711 N Charles St",
+  "time": "",
+  "note": "TV episodes in the revival series, horror-mystery. Date seen in a search excerpt of the Charles revival page; check showtime.",
+  "url": "https://thecharles.com/movies/revival-series/"
+ },
+ {
   "date": "2027-02-19",
   "title": "Blade Rave (vampire-themed rave)",
   "type": "music",
@@ -216,6 +252,33 @@
   "time": "21:00",
   "note": "Described as goth, techno and house in one search summary; the genre is not firmly confirmed. Tickets from about $30-35.",
   "url": "https://nightout.com/events/v/blade-rave-a-vampire-themed-rave-nevermore-hall-baltimore-2027-02-19/tickets"
+ },
+ {
+  "date": "2027-02-19",
+  "title": "American Craft Made Baltimore, day 1",
+  "type": "fiber",
+  "venue": "Baltimore Convention Center",
+  "time": "10 AM-6 PM",
+  "note": "General craft fair that includes fiber artists, not fiber-only. Admission price varies between listings.",
+  "url": "https://craftcouncil.org/events/2027-american-craft-made-baltimore/"
+ },
+ {
+  "date": "2027-02-20",
+  "title": "American Craft Made Baltimore, day 2",
+  "type": "fiber",
+  "venue": "Baltimore Convention Center",
+  "time": "10 AM-6 PM",
+  "note": "General craft fair that includes fiber artists.",
+  "url": "https://craftcouncil.org/events/2027-american-craft-made-baltimore/"
+ },
+ {
+  "date": "2027-02-21",
+  "title": "American Craft Made Baltimore, day 3",
+  "type": "fiber",
+  "venue": "Baltimore Convention Center",
+  "time": "11 AM-5 PM",
+  "note": "General craft fair that includes fiber artists. One community calendar lists 10 AM-6 PM instead.",
+  "url": "https://craftcouncil.org/events/2027-american-craft-made-baltimore/"
  },
  {
   "date": "2027-03-04",
