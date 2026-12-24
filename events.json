@@ -63,6 +63,15 @@
  },
  {
   "date": "2027-01-02",
+  "note": "First-Saturday meeting; confirm for holiday week",
+  "time": "11 AM–2 PM",
+  "title": "African American Quilters of Baltimore",
+  "type": "fiber",
+  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
+  "venue": "St. Bartholomew’s Church, 4711 Edmondson Ave"
+ },
+ {
+  "date": "2027-01-02",
   "note": "Techno, ambient (not from RA listing text)",
   "time": "10 AM–4 PM",
   "title": "First Flush Into 2027",
@@ -175,6 +184,15 @@
  },
  {
   "date": "2027-02-06",
+  "note": "Recurring first Saturday",
+  "time": "11 AM–2 PM",
+  "title": "African American Quilters of Baltimore",
+  "type": "fiber",
+  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
+  "venue": "St. Bartholomew’s Church"
+ },
+ {
+  "date": "2027-02-06",
   "title": "Kellie Allen at Dark Room, with Feroun",
   "type": "music",
   "venue": "Dark Room",
@@ -215,6 +233,15 @@
   "type": "film",
   "url": "https://oazis.app/en/event/mondo-baltimore-baltimore",
   "venue": "Ottobar upstairs"
+ },
+ {
+  "date": "2027-03-06",
+  "note": "Recurring first Saturday",
+  "time": "11 AM–2 PM",
+  "title": "African American Quilters of Baltimore",
+  "type": "fiber",
+  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
+  "venue": "St. Bartholomew’s Church"
  },
  {
   "date": "2027-04-17",
