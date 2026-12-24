@@ -35,6 +35,15 @@
   "venue": "Peabody Heights Brewery, 401 E 30th St"
  },
  {
+  "date": "2026-12-24",
+  "title": "Eyes Wide Shut",
+  "type": "film",
+  "venue": "The Charles, 1711 N Charles St",
+  "time": "9 PM",
+  "note": "Also Dec 26 at 11 AM and Dec 28 at 7 PM. Visually notable for Kubrick's saturated Christmas-light color and slow, gliding camerawork.",
+  "url": "https://thecharles.com/movie/eyes-wide-shut/"
+ },
+ {
   "date": "2026-12-26",
   "note": "Electronic/hip hop, 21+, $18",
   "time": "8 PM",
@@ -60,6 +69,24 @@
   "type": "music",
   "url": "https://ra.co/events/us/baltimore",
   "venue": "Club 1722"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Off The Record: NYE",
+  "type": "music",
+  "venue": "Offstage, 600 Water St",
+  "time": "9 PM - 7 AM",
+  "note": "House, techno, bass across four stages (genres from the Visit Baltimore listing).",
+  "url": "https://baltimore.org/event/off-the-record-nye/"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Batman (1966)",
+  "type": "film",
+  "venue": "The Charles, 1711 N Charles St",
+  "time": "9 PM",
+  "note": "Camp comic-book B-movie fun with pop-art color.",
+  "url": "https://thecharles.com/movie/batman-1966/"
  },
  {
   "date": "2027-01-02",
@@ -89,6 +116,33 @@
   "url": "https://www.happyhourfabric.com/"
  },
  {
+  "date": "2027-01-02",
+  "title": "Citizen Kane",
+  "type": "film",
+  "venue": "The Charles, 1711 N Charles St",
+  "time": "11:30 AM",
+  "note": "Also Jan 4 at 7 PM. Visually notable for deep-focus photography, low angles and high-contrast black and white.",
+  "url": "https://thecharles.com/movie/citizen-kane/"
+ },
+ {
+  "date": "2027-01-03",
+  "title": "Socks from the Top Down (class)",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $90. Check the link for times and open spots.",
+  "url": "https://www.lovelyarns.com/service-page/socks-from-the-top-down-8"
+ },
+ {
+  "date": "2027-01-05",
+  "title": "The Future of Flax in the Mid-Atlantic, with Janell Wysock (Weavers Guild program)",
+  "type": "fiber",
+  "venue": "Online (Zoom)",
+  "time": "7:30 PM",
+  "note": "Weavers Guild of Greater Baltimore.",
+  "url": "https://wggb.org/calendar-2026-2027/"
+ },
+ {
   "date": "2027-01-06",
   "note": "First Wednesdays",
   "time": "6–8 PM",
@@ -105,6 +159,24 @@
   "type": "film",
   "url": "https://oazis.app/en/event/mondo-baltimore-baltimore-2027-01-07",
   "venue": "Ottobar upstairs, 2549 N Howard St"
+ },
+ {
+  "date": "2027-01-07",
+  "title": "Twin Peaks Season 2, Episodes 12-13",
+  "type": "film",
+  "venue": "The Charles, 1711 N Charles St",
+  "time": "9 PM",
+  "note": "Surreal mystery television on the big screen, part of the run whose later episodes you already have.",
+  "url": "https://thecharles.com/movie/twin-peaks-season-2-episodes-12-13/"
+ },
+ {
+  "date": "2027-01-07",
+  "title": "Building Blocks knitting series: Texture Trove",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "$50.",
+  "url": "https://www.lovelyarns.com/service-page/building-blocks-knitting-series-texture-trove"
  },
  {
   "date": "2027-01-09",
@@ -133,6 +205,42 @@
   "url": "https://quiltguilds.com/maryland-quilt-guilds/"
  },
  {
+  "date": "2027-01-09",
+  "title": "Chris Butler Benefit Rave",
+  "type": "music",
+  "venue": "Baltimore Soundstage, 124 Market Place",
+  "time": "8 PM",
+  "note": "Genre not confirmed. 18+. DJs include Don Dc, Primordial Vibe, Half Hack3d and Flipswitch. Rescheduled from Dec 17.",
+  "url": "https://www.baltimoresoundstage.com/events/chris-butler-benefit-rave-18/"
+ },
+ {
+  "date": "2027-01-09",
+  "title": "Erman Pullover (class)",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $140.",
+  "url": "https://www.lovelyarns.com/service-page/erman-pullover"
+ },
+ {
+  "date": "2027-01-09",
+  "title": "Knitting 2.0",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $60.",
+  "url": "https://www.lovelyarns.com/service-page/knitting-2-0-9"
+ },
+ {
+  "date": "2027-01-09",
+  "title": "Vault99",
+  "type": "music",
+  "venue": "halo, 2031 Maryland Ave",
+  "time": "9 PM - 2 AM",
+  "note": "Genre not confirmed. The listing tags it only as a club DJ set, with Agustina Azul as artist and host. RA page not opened.",
+  "url": "https://ra.co/events/2616205"
+ },
+ {
   "date": "2027-01-10",
   "title": "What's Next fiber arts group meetup",
   "type": "fiber",
@@ -140,6 +248,33 @@
   "time": "3:00-5:00 PM",
   "note": "RSVP by email to the organization. Listing may be a placeholder; confirm before going.",
   "url": "https://whatsnextbaltimore.org/events"
+ },
+ {
+  "date": "2027-01-10",
+  "title": "Hairpin Lace",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "$60.",
+  "url": "https://www.lovelyarns.com/service-page/hairpin-lace"
+ },
+ {
+  "date": "2027-01-10",
+  "title": "Learn to Knit (January)",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $100.",
+  "url": "https://www.lovelyarns.com/service-page/learn-to-knit-36"
+ },
+ {
+  "date": "2027-01-12",
+  "title": "Learn to Weave",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $300.",
+  "url": "https://www.lovelyarns.com/service-page/learn-to-weave-5"
  },
  {
   "date": "2027-01-14",
@@ -151,6 +286,15 @@
   "url": "https://thecharles.com/movies/revival-series/"
  },
  {
+  "date": "2027-01-15",
+  "title": "Depth Perception: Refract, JMACK, B33, Datadrop, Bee Blizz",
+  "type": "music",
+  "venue": "The Manor",
+  "time": "9 PM",
+  "note": "Genre not confirmed. Time is from the 19hz.info listing.",
+  "url": "https://posh.vip/e/115-refract-at-the-manor"
+ },
+ {
   "date": "2027-01-16",
   "title": "Miller's Crossing (revival series)",
   "type": "film",
@@ -158,6 +302,15 @@
   "time": "11:30 AM (usual Saturday revival slot)",
   "note": "Visually notable for Barry Sonnenfeld's composed, autumnal photography, especially the forest scenes. Time comes from the series' general pattern.",
   "url": "https://thecharles.com/movies/revival-series/"
+ },
+ {
+  "date": "2027-01-16",
+  "title": "Beginnings and Endings (knitting class)",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "$60.",
+  "url": "https://www.lovelyarns.com/service-page/beginnings-and-endings"
  },
  {
   "date": "2027-01-21",
@@ -178,12 +331,48 @@
   "url": "https://wggb.org/product/coming-soon-workshop-play-with-color-jan-23-2027/"
  },
  {
+  "date": "2027-01-23",
+  "title": "Knitting 911",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "$60.",
+  "url": "https://www.lovelyarns.com/service-page/knitting-911-11"
+ },
+ {
+  "date": "2027-01-23",
+  "title": "Crochet Bootcamp (January)",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $100.",
+  "url": "https://www.lovelyarns.com/service-page/crochet-bootcamp-39"
+ },
+ {
+  "date": "2027-01-24",
+  "title": "Crochet 2.0: Granny Squares with Oona",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "$60.",
+  "url": "https://www.lovelyarns.com/service-page/crochet-2-0-granny-squares-w-oona-3"
+ },
+ {
   "date": "2027-01-25",
   "note": "Revival, apocalyptic; time not listed",
   "title": "The Hole (Tsai Ming-liang)",
   "type": "film",
   "url": "https://thecharles.com/movies/",
   "venue": "The Charles"
+ },
+ {
+  "date": "2027-01-26",
+  "title": "Tapestry Weaving",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $150.",
+  "url": "https://www.lovelyarns.com/service-page/tapestry-weaving-10"
  },
  {
   "date": "2027-01-28",
@@ -218,6 +407,15 @@
   "time": "11:30 AM (usual Saturday revival slot)",
   "note": "Film noir, visually notable for John Alton's deep shadows, hard backlight and fog. Time comes from the series' general pattern.",
   "url": "https://thecharles.com/movies/revival-series/"
+ },
+ {
+  "date": "2027-01-30",
+  "title": "Learn to Drop Spin",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "$85.",
+  "url": "https://www.lovelyarns.com/service-page/learn-to-drop-spin-11"
  },
  {
   "date": "2027-01-31",
@@ -273,6 +471,15 @@
   "url": "https://venunite.com/events/teen-lab-embroidery"
  },
  {
+  "date": "2027-02-04",
+  "title": "Building Blocks knitting series: Trellis",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "$50.",
+  "url": "https://www.lovelyarns.com/service-page/building-blocks-knitting-series-trellis"
+ },
+ {
   "date": "2027-02-05",
   "title": "Baltimore Heritage Quilt Guild Come and Go Retreat, day 1",
   "type": "fiber",
@@ -318,6 +525,42 @@
   "url": "https://thecharles.com/movies/revival-series/"
  },
  {
+  "date": "2027-02-06",
+  "title": "Weavers Guild Member Sale (equipment, yarn and tools)",
+  "type": "fiber",
+  "venue": "Old Courtroom, HCAC (Ellicott City)",
+  "time": "10 AM - 2 PM",
+  "note": "Outside Baltimore city. The page does not spell out HCAC or say whether non-members can shop.",
+  "url": "https://wggb.org/calendar-2026-2027/"
+ },
+ {
+  "date": "2027-02-06",
+  "title": "HEKLA Mosaic Crocheted Mittens",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $90.",
+  "url": "https://www.lovelyarns.com/service-page/hekla-mosaic-crocheted-mittens"
+ },
+ {
+  "date": "2027-02-06",
+  "title": "Top Down Raglan Sweater",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $100.",
+  "url": "https://www.lovelyarns.com/service-page/top-down-raglan-sweater-12"
+ },
+ {
+  "date": "2027-02-07",
+  "title": "Crocheted Valentines",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "$60.",
+  "url": "https://www.lovelyarns.com/service-page/crocheted-valentines-1"
+ },
+ {
   "date": "2027-02-11",
   "note": "Experimental horror; first listed date",
   "title": "Begotten",
@@ -342,6 +585,15 @@
   "time": "11:30 AM (usual Saturday revival slot)",
   "note": "Arthouse. Visually notable for Kazuo Miyagawa's dappled forest light and fluid camerawork. Time comes from the series' general pattern.",
   "url": "https://thecharles.com/movies/revival-series/"
+ },
+ {
+  "date": "2027-02-13",
+  "title": "Learn to Knit (February)",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $100.",
+  "url": "https://www.lovelyarns.com/service-page/learn-to-knit-37"
  },
  {
   "date": "2027-02-18",
@@ -387,6 +639,15 @@
   "time": "11:30 AM (usual Saturday revival slot)",
   "note": "Arthouse (Abbas Kiarostami). Visually notable for its hillside village compositions and the recurring zigzag path. Time comes from the series' general pattern.",
   "url": "https://thecharles.com/movies/revival-series/"
+ },
+ {
+  "date": "2027-02-20",
+  "title": "Crochet Bootcamp (February)",
+  "type": "fiber",
+  "venue": "Lovelyarns, 3610 Falls Rd",
+  "time": "",
+  "note": "Start date. $100.",
+  "url": "https://www.lovelyarns.com/service-page/crochet-bootcamp-40"
  },
  {
   "date": "2027-02-21",
