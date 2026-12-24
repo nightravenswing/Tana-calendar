@@ -19,11 +19,12 @@
  },
  {
   "date": "2026-12-24",
-  "note": "Horror; check daily showtimes",
+  "note": "Horror. Also Dec 25 at 12:45, 3:45, 6:45 and 9:45 PM. Later days are on the theater's page.",
   "title": "Werwulf opens",
   "type": "film",
-  "url": "https://thecharles.com/movies/",
-  "venue": "The Charles"
+  "url": "https://thecharles.com/movie/werwulf/",
+  "venue": "The Charles",
+  "time": "3:50, 6:50, 9:45 PM"
  },
  {
   "date": "2026-12-24",
@@ -359,11 +360,12 @@
  },
  {
   "date": "2027-01-25",
-  "note": "Revival, apocalyptic; time not listed",
+  "note": "Revival, apocalyptic",
   "title": "The Hole (Tsai Ming-liang)",
   "type": "film",
-  "url": "https://thecharles.com/movies/",
-  "venue": "The Charles"
+  "url": "https://thecharles.com/movie/the-hole/",
+  "venue": "The Charles",
+  "time": "7 PM (usual Monday revival slot)"
  },
  {
   "date": "2027-01-26",
@@ -379,8 +381,9 @@
   "note": "70s sci-fi revival; first listed date",
   "title": "Demon Seed",
   "type": "film",
-  "url": "https://thecharles.com/movies/",
-  "venue": "The Charles"
+  "url": "https://thecharles.com/movie/demon-seed/",
+  "venue": "The Charles",
+  "time": "9 PM (usual Thursday revival slot)"
  },
  {
   "date": "2027-01-30",
@@ -448,9 +451,9 @@
   "title": "Twin Peaks Season 2, Episodes 17-19",
   "type": "film",
   "venue": "The Charles, 1711 N Charles St",
-  "time": "",
-  "note": "TV episodes in the revival series, horror-mystery. Date seen in a search excerpt of the Charles revival page; the page itself could not be opened. Check showtime.",
-  "url": "https://thecharles.com/movies/revival-series/"
+  "time": "9 PM (usual Thursday revival slot)",
+  "note": "TV episodes in the revival series, horror-mystery. Time comes from the series' general pattern.",
+  "url": "https://thecharles.com/movie/twin-peaks-season-2-episodes-17-19/"
  },
  {
   "date": "2027-02-04",
@@ -565,8 +568,9 @@
   "note": "Experimental horror; first listed date",
   "title": "Begotten",
   "type": "film",
-  "url": "https://thecharles.com/movies/",
-  "venue": "The Charles"
+  "url": "https://thecharles.com/movie/begotten/",
+  "venue": "The Charles",
+  "time": "9 PM (usual Thursday revival slot)"
  },
  {
   "date": "2027-02-13",
@@ -600,9 +604,9 @@
   "title": "Twin Peaks Season 2, Episodes 20-22",
   "type": "film",
   "venue": "The Charles, 1711 N Charles St",
-  "time": "",
-  "note": "TV episodes in the revival series, horror-mystery. Date seen in a search excerpt of the Charles revival page; check showtime.",
-  "url": "https://thecharles.com/movies/revival-series/"
+  "time": "9 PM (usual Thursday revival slot)",
+  "note": "TV episodes in the revival series, horror-mystery. Time comes from the series' general pattern.",
+  "url": "https://thecharles.com/movie/twin-peaks-season-2-episodes-20-22/"
  },
  {
   "date": "2027-02-19",
@@ -663,8 +667,9 @@
   "note": "First listed date",
   "title": "Twin Peaks: Fire Walk With Me",
   "type": "film",
-  "url": "https://thecharles.com/movies/",
-  "venue": "The Charles"
+  "url": "https://thecharles.com/movie/twin-peaks-fire-walk-with-me/",
+  "venue": "The Charles",
+  "time": "9 PM (usual Thursday revival slot)"
  },
  {
   "date": "2027-03-04",
