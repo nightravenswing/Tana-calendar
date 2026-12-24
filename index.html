@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Baltimore Bass &amp; Fiber</title>
+<meta name="claude:search" content="A calendar of Baltimore-area electronic music, horror and sci-fi film, and fiber arts events. Browse by month, filter by music, film or fiber, tap a day, and open each event's source.">
+<style>
+:root{--bg:#f6f3ee;--fg:#1d1a22;--mut:#6b6472;--card:#fff;--m:#6d35c9;--f:#b4551d;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141218;--fg:#eee9f2;--mut:#a79fb0;--card:#201d27;--m:#b794f6;--f:#f0a064;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#141218;--fg:#eee9f2;--mut:#a79fb0;--card:#201d27;--m:#b794f6;--f:#f0a064;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:16px}
+h1{font-size:22px;margin:0 0 10px}
+button{font:inherit;color:var(--fg);background:var(--card);border:1px solid transparent;border-radius:8px;padding:6px 10px}
+button[aria-pressed=true]{border-color:var(--fg)}
+.bar{display:flex;gap:6px;align-items:center;margin:8px 0;flex-wrap:wrap}
+.bar b{flex:1;text-align:center}
+#grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
+#grid span{color:var(--mut);font-size:12px}
+#grid button{padding:5px 0;min-height:42px}
+i{display:inline-block;width:6px;height:6px;border-radius:3px;margin:0 1px;background:var(--m)}
+i.fiber{background:var(--f)}
+i.film{background:#23966f}
+article.film{border-left-color:#23966f}
+article{background:var(--card);border-radius:10px;padding:10px 12px;margin:8px 0;border-left:4px solid var(--m)}
+article.fiber{border-color:var(--f)}
+article div,#note{color:var(--mut);font-size:13px}
+a{color:inherit}
+</style></head><body><main>
+<h1>Baltimore Bass &amp; Fiber</h1>
+<div class="bar" id="filters"></div>
+<div class="bar"><button id="prev" aria-label="Previous month">‹</button><b id="title"></b><button id="next" aria-label="Next month">›</button></div>
+<div id="grid"></div>
+<div id="list"></div>
+<p id="note">Loading events…</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let events=[],type="all",day=null;
+const now=new Date();let y=now.getFullYear(),m=now.getMonth();
+const el=(t,txt,cls)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+function render(){
+ $("filters").replaceChildren(...["all","music","film","fiber"].map(t=>{const b=el("button",{all:"All",music:"Music",film:"Horror & sci-fi",fiber:"Fiber arts"}[t]);b.setAttribute("aria-pressed",type===t);b.onclick=()=>{type=t;render()};return b}));
+ $("title").textContent=new Date(y,m,1).toLocaleDateString("en-US",{month:"long",year:"numeric"});
+ const key=y+"-"+String(m+1).padStart(2,"0");
+ const shown=events.filter(e=>String(e.date).startsWith(key)&&(type==="all"||e.type===type)).sort((a,b)=>a.date.localeCompare(b.date));
+ const cells=[..."SMTWTFS"].map(d=>el("span",d));
+ for(let i=0;i<new Date(y,m,1).getDay();i++)cells.push(el("span"));
+ for(let d=1;d<=new Date(y,m+1,0).getDate();d++){
+  const k=key+"-"+String(d).padStart(2,"0"),b=el("button",d);
+  b.append(el("br"),...shown.filter(e=>e.date===k).map(e=>el("i",null,e.type)));
+  b.setAttribute("aria-pressed",day===k);b.onclick=()=>{day=day===k?null:k;render()};cells.push(b)}
+ $("grid").replaceChildren(...cells);
+ const list=shown.filter(e=>!day||e.date===day);
+ $("list").replaceChildren(...list.map(e=>{
+  const a=el("article",null,e.type);
+  const when=new Date(e.date+"T12:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});
+  a.append(el("div",[when,e.time].filter(Boolean).join(" · ")),el("strong",e.title),el("div",[e.venue,e.note].filter(Boolean).join(" · ")));
+  if(/^https:\/\//.test(e.url)){const l=el("a","Source");l.href=e.url;l.target="_blank";l.rel="noopener";a.append(l)}
+  return a}));
+ if(!list.length&&events.length)$("list").append(el("p","Nothing listed for this selection."));
+}
+function move(n){const d=new Date(y,m+n,1);y=d.getFullYear();m=d.getMonth();day=null;render()}
+$("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);
+render();
+fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{events=d;$("note").textContent="Updates weekly. Confirm times with the source.";render()}).catch(()=>{$("note").textContent="Events couldn’t be loaded."});
+</script></body></html>

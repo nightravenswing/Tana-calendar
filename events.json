@@ -1,0 +1,210 @@
+[
+ {
+  "date": "2026-12-23",
+  "note": "First run",
+  "time": "12:40, 4:00, 7:30, 9:10 PM",
+  "title": "Dune: Part Three",
+  "type": "film",
+  "url": "https://thecharles.com/movies/",
+  "venue": "The Charles, 1711 N Charles St"
+ },
+ {
+  "date": "2027-03-04",
+  "note": "First listed date",
+  "title": "Twin Peaks: Fire Walk With Me",
+  "type": "film",
+  "url": "https://thecharles.com/movies/",
+  "venue": "The Charles"
+ },
+ {
+  "date": "2026-12-23",
+  "note": "First run",
+  "time": "12:15, 3:30, 6:45 PM",
+  "title": "Dune: Part Three",
+  "type": "film",
+  "url": "https://thesenatortheatre.com/",
+  "venue": "Senator, 5904 York Rd (about 5 mi)"
+ },
+ {
+  "date": "2026-12-24",
+  "note": "Horror; check daily showtimes",
+  "title": "Werwulf opens",
+  "type": "film",
+  "url": "https://thecharles.com/movies/",
+  "venue": "The Charles"
+ },
+ {
+  "date": "2027-01-07",
+  "note": "Monthly cult film night; title not listed",
+  "time": "7 PM",
+  "title": "Mondo Baltimore!",
+  "type": "film",
+  "url": "https://oazis.app/en/event/mondo-baltimore-baltimore-2027-01-07",
+  "venue": "Ottobar upstairs, 2549 N Howard St"
+ },
+ {
+  "date": "2027-02-04",
+  "note": "Expected: first Thursday monthly",
+  "time": "7 PM",
+  "title": "Mondo Baltimore!",
+  "type": "film",
+  "url": "https://oazis.app/en/event/mondo-baltimore-baltimore",
+  "venue": "Ottobar upstairs"
+ },
+ {
+  "date": "2027-03-04",
+  "note": "Expected: first Thursday monthly",
+  "time": "7 PM",
+  "title": "Mondo Baltimore!",
+  "type": "film",
+  "url": "https://oazis.app/en/event/mondo-baltimore-baltimore",
+  "venue": "Ottobar upstairs"
+ },
+ {
+  "date": "2027-01-25",
+  "note": "Revival, apocalyptic; time not listed",
+  "title": "The Hole (Tsai Ming-liang)",
+  "type": "film",
+  "url": "https://thecharles.com/movies/",
+  "venue": "The Charles"
+ },
+ {
+  "date": "2027-01-28",
+  "note": "70s sci-fi revival; first listed date",
+  "title": "Demon Seed",
+  "type": "film",
+  "url": "https://thecharles.com/movies/",
+  "venue": "The Charles"
+ },
+ {
+  "date": "2027-02-11",
+  "note": "Experimental horror; first listed date",
+  "title": "Begotten",
+  "type": "film",
+  "url": "https://thecharles.com/movies/",
+  "venue": "The Charles"
+ },
+ {
+  "date": "2027-01-02",
+  "note": "First-Saturday meeting; confirm for holiday week",
+  "time": "11 AM–2 PM",
+  "title": "African American Quilters of Baltimore",
+  "type": "fiber",
+  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
+  "venue": "St. Bartholomew’s Church, 4711 Edmondson Ave"
+ },
+ {
+  "date": "2027-01-06",
+  "note": "First Wednesdays",
+  "time": "6–8 PM",
+  "title": "Community Stitch Night",
+  "type": "fiber",
+  "url": "https://baltimorebeat.com/baltimore-events-12-23-26-1-6-26/",
+  "venue": "Creative Alliance, 3134 Eastern Ave"
+ },
+ {
+  "date": "2027-02-06",
+  "note": "Recurring first Saturday",
+  "time": "11 AM–2 PM",
+  "title": "African American Quilters of Baltimore",
+  "type": "fiber",
+  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
+  "venue": "St. Bartholomew’s Church"
+ },
+ {
+  "date": "2027-03-06",
+  "note": "Recurring first Saturday",
+  "time": "11 AM–2 PM",
+  "title": "African American Quilters of Baltimore",
+  "type": "fiber",
+  "url": "https://quiltguilds.com/maryland-quilt-guilds/",
+  "venue": "St. Bartholomew’s Church"
+ },
+ {
+  "date": "2027-01-09",
+  "note": "Guild is based in Ellicott City; check registration",
+  "title": "Dyeing workshops with Mary Herron",
+  "type": "fiber",
+  "url": "https://wggb.org/",
+  "venue": "Weavers Guild of Greater Baltimore"
+ },
+ {
+  "date": "2027-01-30",
+  "note": "Maryland Sheep & Wool classes",
+  "title": "Sheep & Wool Winterfest, day 1",
+  "type": "fiber",
+  "url": "https://sheepandwool.org/winterfest-2027/",
+  "venue": "Online"
+ },
+ {
+  "date": "2027-01-31",
+  "note": "Maryland Sheep & Wool classes",
+  "title": "Sheep & Wool Winterfest, day 2",
+  "type": "fiber",
+  "url": "https://sheepandwool.org/winterfest-2027/",
+  "venue": "Online"
+ },
+ {
+  "date": "2027-04-17",
+  "note": "Baltimore Heritage Quilt Guild",
+  "time": "10 AM–5 PM",
+  "title": "Quilt EXPO 2027, day 1",
+  "type": "fiber",
+  "url": "https://www.baltimorequilters.com/expo-2027/",
+  "venue": "Maryland State Fairgrounds, Timonium"
+ },
+ {
+  "date": "2027-04-18",
+  "note": "Baltimore Heritage Quilt Guild",
+  "time": "10 AM–5 PM",
+  "title": "Quilt EXPO 2027, day 2",
+  "type": "fiber",
+  "url": "https://www.baltimorequilters.com/expo-2027/",
+  "venue": "Maryland State Fairgrounds, Timonium"
+ },
+ {
+  "date": "2026-12-24",
+  "note": "Free; all crafters",
+  "time": "5–10 PM",
+  "title": "Craft and Beer Social Club",
+  "type": "fiber",
+  "url": "https://baltimorebeat.com/baltimore-events-12-23-26-1-6-26/",
+  "venue": "Peabody Heights Brewery, 401 E 30th St"
+ },
+ {
+  "date": "2026-12-26",
+  "note": "Electronic/hip hop, 21+, $18",
+  "time": "8 PM",
+  "title": "Soohan, illexxandra, James Nasty, DJ Shakey",
+  "type": "music",
+  "url": "https://baltimorebeat.com/baltimore-events-12-23-26-1-6-26/",
+  "venue": "Metro Baltimore, 1700 N Charles St"
+ },
+ {
+  "date": "2026-12-31",
+  "note": "Club, house, electro",
+  "time": "8 PM",
+  "title": "NYE: Kotic Couture, lady lavender, Kade Young",
+  "type": "music",
+  "url": "https://ra.co/events/us/baltimore",
+  "venue": "Halo"
+ },
+ {
+  "date": "2026-12-31",
+  "note": "Genre not confirmed",
+  "time": "8 PM",
+  "title": "Sub-Zero",
+  "type": "music",
+  "url": "https://ra.co/events/us/baltimore",
+  "venue": "Club 1722"
+ },
+ {
+  "date": "2027-01-02",
+  "note": "Techno, ambient (not from RA listing text)",
+  "time": "10 AM–4 PM",
+  "title": "First Flush Into 2027",
+  "type": "music",
+  "url": "https://findmyrave.com/raves/baltimore/new-years-eve",
+  "venue": "Area 405, 405 E Oliver St"
+ }
+]
