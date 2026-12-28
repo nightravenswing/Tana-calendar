@@ -54,6 +54,15 @@
   "venue": "Metro Baltimore, 1700 N Charles St"
  },
  {
+  "date": "2026-12-28",
+  "title": "Eyes Wide Shut",
+  "type": "film",
+  "venue": "The Charles, 1711 N Charles St",
+  "time": "7:00 PM",
+  "note": "This is tonight. Visually notable for Kubrick's saturated colored light, Christmas-lit interiors and slow gliding camera. Time comes from an aggregator, not the theater's own page.",
+  "url": "https://baltimore-arts.com/e/_5xuJFFcgSI"
+ },
+ {
   "date": "2026-12-31",
   "note": "Club, house, electro",
   "time": "8 PM",
@@ -180,6 +189,15 @@
   "url": "https://www.lovelyarns.com/service-page/building-blocks-knitting-series-texture-trove"
  },
  {
+  "date": "2027-01-08",
+  "title": "Sqishi (Offstage)",
+  "type": "music",
+  "venue": "Mosaic",
+  "time": "9 PM–2 AM",
+  "note": "Genre not confirmed. 18+, tickets from $17.",
+  "url": "https://posh.vip/e/sqishi-1"
+ },
+ {
   "date": "2027-01-09",
   "note": "Guild is based in Ellicott City; check registration",
   "title": "Dyeing workshops with Mary Herron",
@@ -292,7 +310,7 @@
   "type": "music",
   "venue": "The Manor",
   "time": "9 PM",
-  "note": "Genre not confirmed. Time is from the 19hz.info listing.",
+  "note": "Drum and bass, breaks, house, dubstep (from artist profiles, not the event page). Time is from the 19hz.info listing.",
   "url": "https://posh.vip/e/115-refract-at-the-manor"
  },
  {
@@ -323,6 +341,15 @@
   "url": "https://thecharles.com/movies/revival-series/"
  },
  {
+  "date": "2027-01-21",
+  "title": "Tangles",
+  "type": "film",
+  "venue": "The Charles, 1711 N Charles St",
+  "time": "Not posted",
+  "note": "Visually notable as a hand-drawn, black-and-white animated adaptation of Sarah Leavitt's graphic memoir. The opening date comes from an aggregator's Charles listing; national release dates reported elsewhere differ.",
+  "url": "https://baltimore-arts.com/e/iEScWAQidNY"
+ },
+ {
   "date": "2027-01-23",
   "title": "Play With Color! workshop with Daryl Lancaster (Weavers Guild of Greater Baltimore)",
   "type": "fiber",
@@ -348,6 +375,33 @@
   "time": "",
   "note": "Start date. $100.",
   "url": "https://www.lovelyarns.com/service-page/crochet-bootcamp-39"
+ },
+ {
+  "date": "2027-01-23",
+  "title": "J.Hn Presents: Bass in the Square (Bemah)",
+  "type": "music",
+  "venue": "El Bufalo",
+  "time": "4–9 PM",
+  "note": "Genre not confirmed. Listed as free, 21+.",
+  "url": "https://posh.vip/e/jhn-presents-bass-in-the-square-bemah"
+ },
+ {
+  "date": "2027-01-23",
+  "title": "PBJ-001: Katarina Especial, Nave Mãe (RoundSound)",
+  "type": "music",
+  "venue": "halo, 2031 Maryland Ave",
+  "time": "9 PM–2 AM",
+  "note": "Genre not confirmed. Details come from an Oazis listing that points to this Resident Advisor page, which I could not open.",
+  "url": "https://ra.co/events/2616336"
+ },
+ {
+  "date": "2027-01-23",
+  "title": "William Shakespeare's Romeo + Juliet: Film in Concert",
+  "type": "film",
+  "venue": "The Lyric, 140 W Mount Royal Ave",
+  "time": "8:00 PM",
+  "note": "Baz Luhrmann's 1996 film with live music. Visually notable for its saturated color, flamboyant production design and frenetic editing.",
+  "url": "https://baltimore.org/event/william-shakespeares-romeo-juliet-film-in-concert/"
  },
  {
   "date": "2027-01-24",
@@ -661,6 +715,15 @@
   "time": "11 AM-5 PM",
   "note": "General craft fair that includes fiber artists. One community calendar lists 10 AM-6 PM instead.",
   "url": "https://craftcouncil.org/events/2027-american-craft-made-baltimore/"
+ },
+ {
+  "date": "2027-02-26",
+  "title": "Kingz of Club Vol. 3: Rod Lee, Scottie B and more",
+  "type": "music",
+  "venue": "Metro Baltimore (formerly Metro Gallery)",
+  "time": "10 PM–1 AM",
+  "note": "Baltimore club (the genre given in WMAR's article about the Kingz of Club event, possibly an earlier edition). It is closely related to Jersey club. $20, 21+. Date and time come from 19hz.",
+  "url": "https://dice.fm/partner/tickets/event/okelrm-kingz-of-club-vol-3-featuring-djs-rod-lee-scottie-b-more-tba-26th-feb-metro-baltimore-baltimore-tickets"
  },
  {
   "date": "2027-03-04",
